@@ -6,7 +6,7 @@
 
 ## Windows desktop evaluation
 
-Download the current **[Windows desktop alpha 0.1.4 (R6)](https://github.com/Nibiru99/eye-to-eye-evaluation/releases/tag/desktop-alpha-20261011-r6)**, together with its release manifest and SHA-256 checksum. The installer includes the application runtime, six default VRMs, geometric menu artwork and 41 managed animations; Node.js and development tools are unnecessary. Android remains an optional separate preview.
+With repository access, download **[Windows desktop alpha 0.1.4 (R6)](https://github.com/Nibiru99/eye-to-eye-evaluation/releases/tag/desktop-alpha-20261011-r6)**, together with its release manifest and SHA-256 checksum. The installer includes the application runtime, six default VRMs, geometric menu artwork and 41 managed animations; Node.js and development tools are unnecessary. Android remains an optional separate preview.
 
 Explore character presentation, VRM loading, animation controls, backgrounds, camera/presentation modes and profiles. Use [DESKTOP-TESTING.md](DESKTOP-TESTING.md) to record what works on your PC and report remaining alpha bugs. Feature availability and behavior depend on the build, supplied assets and hardware.
 
@@ -44,6 +44,6 @@ Individuals and organizations may evaluate designated binaries for **30 calendar
 
 Companies can discuss platform integration, colors, presentation design, function changes and production licensing with David Glowalla. Production/OEM use, redistribution, source access and modification require a separate written agreement. The pre-existing application remains his property; separately licensed components retain their terms.
 
-Report reproducible bugs and refinement requests through [Issues](https://github.com/Nibiru99/eye-to-eye-evaluation/issues), including build/hash, Windows version, GPU and steps. Keep confidential platform information out of public issues. A request does not itself commission work or grant deployment rights.
+Report reproducible bugs and refinement requests through [Issues](https://github.com/Nibiru99/eye-to-eye-evaluation/issues), including build/hash, Windows version, GPU and steps. Keep confidential platform information out of issue reports. A request does not itself commission work or grant deployment rights.
 
 This repository distributes evaluation binaries, documentation and examples. Development source remains private. Packaging does not guarantee protection against reverse engineering.
