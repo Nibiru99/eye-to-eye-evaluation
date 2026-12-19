@@ -21,6 +21,6 @@ The APK declares camera, audio recording, network, foreground media projection a
 
 ## Feedback
 
-Report the build/hash, device and Android version, steps, expected behavior and actual behavior. Screenshots or short recordings are useful when they contain no private messages, faces or other personal information. Use the evaluation repository's issue tracker after it is created.
+Report the build/hash, device and Android version, steps, expected behavior and actual behavior. Screenshots or short recordings are useful when they contain no private messages, faces or other personal information. Use the public [Issues tracker](https://github.com/Nibiru99/eye-to-eye-evaluation/issues) with nonconfidential material.
 
 Company feedback can also identify desired colors, functions, removals or integrations. Those requests can become a separately agreed customization or integration scope. Evaluation feedback does not itself authorize production use or redistribution.
